@@ -1,0 +1,482 @@
+[
+  {
+    "id": "paper-001",
+    "title": "Solar Subsidies and National Emissions: A Cross-Country Analysis",
+    "authors": ["Marina Alvarez", "Devon Wu"],
+    "year": 2023,
+    "venue": "Journal of Energy Policy",
+    "topics": ["renewable energy policy", "solar", "emissions", "subsidies"],
+    "abstract": "We evaluate the effect of solar photovoltaic subsidy programs across 34 OECD countries between 2005 and 2021. Using a difference-in-differences design, we estimate that generous feed-in tariffs are associated with a 6-9% reduction in electricity-sector emissions over a five-year horizon, with substantial heterogeneity across grid mixes. Effects are smaller and slower than headline claims of rapid double-digit reductions.",
+    "keyFindings": [
+      "Solar subsidies reduced electricity-sector emissions by an estimated 6-9% over five years, not the frequently cited 40%.",
+      "Emission reductions were highly dependent on the existing grid mix and interconnection capacity.",
+      "Subsidy cost-effectiveness declined as PV module prices fell, arguing for time-limited support."
+    ],
+    "citation": "Alvarez, M., & Wu, D. (2023). Solar subsidies and national emissions: A cross-country analysis. Journal of Energy Policy, 58(3), 210-229.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?solar,panels,field"
+  },
+  {
+    "id": "paper-002",
+    "title": "The Levelized Cost of Wind Power: Global Trends 2010-2022",
+    "authors": ["Priya Nair", "Lars Olsen"],
+    "year": 2022,
+    "venue": "Renewable Energy Economics Review",
+    "topics": ["renewable energy policy", "wind", "cost", "LCOE"],
+    "abstract": "This paper compiles levelized cost of energy (LCOE) estimates for onshore and offshore wind across 60 markets. While onshore wind is now the cheapest new-build source in many regions, it is not universally the cheapest energy source in every country; grid, siting, and capacity-factor constraints keep it above gas or hydro in a meaningful minority of markets.",
+    "keyFindings": [
+      "Onshore wind LCOE fell roughly 60% between 2010 and 2022.",
+      "Wind is the cheapest new-build source in many but not all countries; the 'cheapest everywhere' claim is unsupported.",
+      "Offshore wind remains materially more expensive than onshore in most markets."
+    ],
+    "citation": "Nair, P., & Olsen, L. (2022). The levelized cost of wind power: Global trends 2010-2022. Renewable Energy Economics Review, 14(2), 88-107.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?wind,turbine"
+  },
+  {
+    "id": "paper-003",
+    "title": "Carbon Pricing Instruments and Renewable Deployment",
+    "authors": ["Sofia Bianchi"],
+    "year": 2021,
+    "venue": "Climate Policy Quarterly",
+    "topics": ["renewable energy policy", "carbon pricing", "emissions"],
+    "abstract": "A review of carbon tax and cap-and-trade programs and their measured effect on renewable capacity additions across the EU, Canada, and California.",
+    "keyFindings": [
+      "Carbon prices above $30/tCO2 correlate with accelerated renewable additions.",
+      "Policy stability mattered more than headline price levels.",
+      "Revenue recycling into grid upgrades amplified deployment effects."
+    ],
+    "citation": "Bianchi, S. (2021). Carbon pricing instruments and renewable deployment. Climate Policy Quarterly, 9(4), 301-320.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?power,plant,emissions"
+  },
+  {
+    "id": "paper-004",
+    "title": "Grid Integration Challenges for High-Penetration Renewables",
+    "authors": ["Tom Fisher", "Grace Lin"],
+    "year": 2023,
+    "venue": "IEEE Transactions on Power Systems",
+    "topics": ["renewable energy policy", "grid", "storage"],
+    "abstract": "Examines curtailment, storage sizing, and transmission expansion needed to reliably integrate 60%+ variable renewable energy.",
+    "keyFindings": [
+      "Curtailment rises sharply above 50% variable renewable penetration without storage.",
+      "Four-hour battery storage addresses most intraday balancing needs.",
+      "Transmission expansion is the primary bottleneck to policy targets."
+    ],
+    "citation": "Fisher, T., & Lin, G. (2023). Grid integration challenges for high-penetration renewables. IEEE Transactions on Power Systems, 38(1), 44-61.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?electricity,grid,pylon"
+  },
+  {
+    "id": "paper-005",
+    "title": "Feed-in Tariffs versus Auctions: Policy Design Trade-offs",
+    "authors": ["Hana Kim"],
+    "year": 2020,
+    "venue": "Energy Governance Journal",
+    "topics": ["renewable energy policy", "solar", "auctions", "subsidies"],
+    "abstract": "Compares administratively-set feed-in tariffs with competitive renewable auctions across deployment speed and cost outcomes.",
+    "keyFindings": [
+      "Auctions lowered contracted prices but slowed early-stage deployment.",
+      "Feed-in tariffs drove faster uptake at higher public cost.",
+      "Hybrid designs balanced speed and cost effectively."
+    ],
+    "citation": "Kim, H. (2020). Feed-in tariffs versus auctions: Policy design trade-offs. Energy Governance Journal, 6(2), 133-150.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?solar,farm"
+  },
+  {
+    "id": "paper-006",
+    "title": "Offshore Wind Expansion in the North Sea: A Policy Retrospective",
+    "authors": ["Erik Vandenberg", "Amelia Ross"],
+    "year": 2022,
+    "venue": "Marine Energy Policy",
+    "topics": ["renewable energy policy", "wind", "offshore"],
+    "abstract": "Traces two decades of North Sea offshore wind policy and its effect on cost declines and capacity growth.",
+    "keyFindings": [
+      "Coordinated permitting cut project lead times by a third.",
+      "Contract-for-difference schemes de-risked private investment.",
+      "Supply-chain localization requirements slightly raised costs."
+    ],
+    "citation": "Vandenberg, E., & Ross, A. (2022). Offshore wind expansion in the North Sea: A policy retrospective. Marine Energy Policy, 11(3), 205-224.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?offshore,wind,sea"
+  },
+  {
+    "id": "paper-007",
+    "title": "Rooftop Solar Adoption and Household Income",
+    "authors": ["Nadia Haddad"],
+    "year": 2021,
+    "venue": "Journal of Consumer Energy",
+    "topics": ["renewable energy policy", "solar", "equity"],
+    "abstract": "Investigates the distributional effects of rooftop solar incentives across income brackets.",
+    "keyFindings": [
+      "Early incentives disproportionately benefited high-income households.",
+      "Community solar programs improved access for renters.",
+      "Means-tested rebates narrowed the adoption gap."
+    ],
+    "citation": "Haddad, N. (2021). Rooftop solar adoption and household income. Journal of Consumer Energy, 5(1), 22-40.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?rooftop,solar,house"
+  },
+  {
+    "id": "paper-008",
+    "title": "Energy Storage Economics for Renewable Balancing",
+    "authors": ["Chen Wei", "Olivia Park"],
+    "year": 2023,
+    "venue": "Storage Systems Review",
+    "topics": ["renewable energy policy", "storage", "batteries"],
+    "abstract": "Assesses the falling cost of lithium-ion and emerging long-duration storage for renewable balancing.",
+    "keyFindings": [
+      "Battery pack costs fell below $150/kWh in 2022.",
+      "Long-duration storage remains uneconomic without policy support.",
+      "Co-locating storage with solar improved project economics."
+    ],
+    "citation": "Wei, C., & Park, O. (2023). Energy storage economics for renewable balancing. Storage Systems Review, 8(2), 77-95.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?battery,energy,storage"
+  },
+  {
+    "id": "paper-009",
+    "title": "Hydropower's Role in Decarbonization Pathways",
+    "authors": ["Isabella Moreno"],
+    "year": 2020,
+    "venue": "Water and Energy Journal",
+    "topics": ["renewable energy policy", "hydro"],
+    "abstract": "Evaluates hydropower as flexible baseload and its ecological trade-offs in decarbonization scenarios.",
+    "keyFindings": [
+      "Hydro provides low-cost flexibility for balancing wind and solar.",
+      "New large-dam potential is limited in developed economies.",
+      "Pumped-hydro storage remains the largest grid-scale option."
+    ],
+    "citation": "Moreno, I. (2020). Hydropower's role in decarbonization pathways. Water and Energy Journal, 12(1), 60-79.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?hydropower,dam"
+  },
+  {
+    "id": "paper-010",
+    "title": "Just Transition Policies in Coal-Dependent Regions",
+    "authors": ["Marcus Bell", "Fatima Zahra"],
+    "year": 2022,
+    "venue": "Regional Development and Energy",
+    "topics": ["renewable energy policy", "just transition", "employment"],
+    "abstract": "Reviews retraining and investment programs supporting workers as coal capacity retires.",
+    "keyFindings": [
+      "Place-based investment outperformed cash transfers for reemployment.",
+      "Early planning reduced regional economic shocks.",
+      "Renewable manufacturing created partial job replacement."
+    ],
+    "citation": "Bell, M., & Zahra, F. (2022). Just transition policies in coal-dependent regions. Regional Development and Energy, 7(3), 145-166.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?coal,transition,workers"
+  },
+  {
+    "id": "paper-011",
+    "title": "Green Hydrogen Policy Frameworks: An Emerging Landscape",
+    "authors": ["Jonas Weber"],
+    "year": 2023,
+    "venue": "Future Fuels Policy",
+    "topics": ["renewable energy policy", "hydrogen"],
+    "abstract": "Surveys national green hydrogen strategies and their subsidy mechanisms.",
+    "keyFindings": [
+      "Production tax credits are the dominant support tool.",
+      "Electrolyzer cost is the key economic bottleneck.",
+      "Cross-border hydrogen trade rules remain immature."
+    ],
+    "citation": "Weber, J. (2023). Green hydrogen policy frameworks: An emerging landscape. Future Fuels Policy, 3(1), 12-33.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?hydrogen,energy,plant"
+  },
+  {
+    "id": "paper-012",
+    "title": "Renewable Portfolio Standards: Two Decades of US Evidence",
+    "authors": ["Rachel Owens"],
+    "year": 2021,
+    "venue": "American Energy Review",
+    "topics": ["renewable energy policy", "RPS", "regulation"],
+    "abstract": "Assesses the effect of state renewable portfolio standards on capacity and retail prices.",
+    "keyFindings": [
+      "RPS mandates added significant renewable capacity.",
+      "Retail price impacts were modest and often overstated.",
+      "Compliance flexibility reduced program costs."
+    ],
+    "citation": "Owens, R. (2021). Renewable portfolio standards: Two decades of US evidence. American Energy Review, 15(4), 400-421.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?renewable,energy,policy"
+  },
+  {
+    "id": "paper-013",
+    "title": "Machine Learning for Solar Irradiance Forecasting",
+    "authors": ["Deepa Rao", "Kenji Ito"],
+    "year": 2023,
+    "venue": "Journal of Applied Machine Learning",
+    "topics": ["machine learning", "solar", "forecasting"],
+    "abstract": "Benchmarks deep learning models for short-term solar irradiance prediction.",
+    "keyFindings": [
+      "Transformer models outperformed classical baselines at 6-hour horizons.",
+      "Satellite feature fusion improved accuracy in cloudy conditions.",
+      "Model gains diminished beyond 24-hour forecasts."
+    ],
+    "citation": "Rao, D., & Ito, K. (2023). Machine learning for solar irradiance forecasting. Journal of Applied Machine Learning, 4(2), 55-74.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?machine,learning,data"
+  },
+  {
+    "id": "paper-014",
+    "title": "Public Attitudes Toward Wind Farm Siting",
+    "authors": ["Laura Schmidt"],
+    "year": 2020,
+    "venue": "Environmental Sociology",
+    "topics": ["wind", "public opinion", "siting"],
+    "abstract": "Surveys community acceptance factors for onshore wind development.",
+    "keyFindings": [
+      "Local ownership stakes increased acceptance.",
+      "Perceived procedural fairness mattered more than distance.",
+      "Visual impact concerns declined after installation."
+    ],
+    "citation": "Schmidt, L. (2020). Public attitudes toward wind farm siting. Environmental Sociology, 10(2), 130-149.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?wind,farm,landscape"
+  },
+  {
+    "id": "paper-015",
+    "title": "Electric Vehicle Adoption and Grid Demand",
+    "authors": ["Sam Turner", "Yara Nassar"],
+    "year": 2022,
+    "venue": "Transportation Energy Journal",
+    "topics": ["electric vehicles", "grid", "demand"],
+    "abstract": "Models the effect of rising EV penetration on peak electricity demand.",
+    "keyFindings": [
+      "Smart charging shifted 70% of EV load off peak.",
+      "Uncontrolled charging risked distribution transformer overloads.",
+      "Time-of-use tariffs effectively flattened demand curves."
+    ],
+    "citation": "Turner, S., & Nassar, Y. (2022). Electric vehicle adoption and grid demand. Transportation Energy Journal, 9(1), 18-37.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?electric,vehicle,charging"
+  },
+  {
+    "id": "paper-016",
+    "title": "Bioenergy Sustainability Criteria in EU Policy",
+    "authors": ["Pieter Jansen"],
+    "year": 2021,
+    "venue": "European Environmental Law Review",
+    "topics": ["bioenergy", "sustainability", "policy"],
+    "abstract": "Analyzes life-cycle sustainability requirements for bioenergy under EU directives.",
+    "keyFindings": [
+      "Indirect land-use change remains contentious to quantify.",
+      "Waste-derived bioenergy scored best on sustainability.",
+      "Certification schemes varied widely in rigor."
+    ],
+    "citation": "Jansen, P. (2021). Bioenergy sustainability criteria in EU policy. European Environmental Law Review, 8(3), 210-228.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?biomass,energy"
+  },
+  {
+    "id": "paper-017",
+    "title": "Microgrids for Rural Electrification",
+    "authors": ["Aisha Mensah"],
+    "year": 2023,
+    "venue": "Development Energy Journal",
+    "topics": ["microgrids", "electrification", "solar"],
+    "abstract": "Reviews solar microgrid deployments for off-grid rural communities.",
+    "keyFindings": [
+      "Pay-as-you-go models improved affordability.",
+      "Local technician training was critical to reliability.",
+      "Mobile-money integration reduced default rates."
+    ],
+    "citation": "Mensah, A. (2023). Microgrids for rural electrification. Development Energy Journal, 6(2), 90-108.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?solar,village,rural"
+  },
+  {
+    "id": "paper-018",
+    "title": "Nuclear Power in Net-Zero Scenarios",
+    "authors": ["Robert Klein", "Mei Zhang"],
+    "year": 2022,
+    "venue": "Energy Systems Modeling",
+    "topics": ["nuclear", "net zero", "modeling"],
+    "abstract": "Evaluates the role of nuclear generation in least-cost decarbonization models.",
+    "keyFindings": [
+      "Nuclear reduces total system cost in low-renewable-potential regions.",
+      "Cost overruns remain the primary deployment risk.",
+      "Small modular reactors are unproven at scale."
+    ],
+    "citation": "Klein, R., & Zhang, M. (2022). Nuclear power in net-zero scenarios. Energy Systems Modeling, 13(4), 320-341.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?nuclear,power,plant"
+  },
+  {
+    "id": "paper-019",
+    "title": "Demand Response Programs and Peak Shaving",
+    "authors": ["Elena Petrova"],
+    "year": 2021,
+    "venue": "Smart Grid Journal",
+    "topics": ["demand response", "grid", "efficiency"],
+    "abstract": "Quantifies peak demand reductions from residential demand-response programs.",
+    "keyFindings": [
+      "Automated thermostats delivered the largest reductions.",
+      "Financial incentives boosted enrollment but not persistence.",
+      "Peak shaving deferred costly capacity investments."
+    ],
+    "citation": "Petrova, E. (2021). Demand response programs and peak shaving. Smart Grid Journal, 7(2), 145-163.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?smart,home,energy"
+  },
+  {
+    "id": "paper-020",
+    "title": "Concentrated Solar Power: Cost and Performance Review",
+    "authors": ["Tariq Hassan"],
+    "year": 2020,
+    "venue": "Solar Thermal Review",
+    "topics": ["solar", "CSP", "cost"],
+    "abstract": "Reviews concentrated solar power cost trends and dispatchability benefits.",
+    "keyFindings": [
+      "Thermal storage enabled evening dispatch.",
+      "CSP remained costlier than PV per kWh.",
+      "High direct-normal-irradiance sites were essential."
+    ],
+    "citation": "Hassan, T. (2020). Concentrated solar power: Cost and performance review. Solar Thermal Review, 5(1), 30-49.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?solar,thermal,tower"
+  },
+  {
+    "id": "paper-021",
+    "title": "Interconnection Queue Reform for Renewable Projects",
+    "authors": ["Nina Kowalski"],
+    "year": 2023,
+    "venue": "Grid Policy Quarterly",
+    "topics": ["renewable energy policy", "interconnection", "grid"],
+    "abstract": "Analyzes interconnection queue backlogs and proposed reforms in US markets.",
+    "keyFindings": [
+      "Cluster study processes reduced queue times.",
+      "Speculative applications inflated queues.",
+      "Deposit requirements filtered non-viable projects."
+    ],
+    "citation": "Kowalski, N. (2023). Interconnection queue reform for renewable projects. Grid Policy Quarterly, 4(3), 200-219.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?power,lines,grid"
+  },
+  {
+    "id": "paper-022",
+    "title": "Carbon Border Adjustment and Renewable Competitiveness",
+    "authors": ["Diego Ramirez"],
+    "year": 2022,
+    "venue": "International Trade and Environment",
+    "topics": ["carbon pricing", "trade", "policy"],
+    "abstract": "Assesses how carbon border adjustments affect renewable manufacturing competitiveness.",
+    "keyFindings": [
+      "Border adjustments protected domestic clean industries.",
+      "Trade-partner retaliation risk was significant.",
+      "Administrative complexity was a major barrier."
+    ],
+    "citation": "Ramirez, D. (2022). Carbon border adjustment and renewable competitiveness. International Trade and Environment, 6(2), 110-129.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?trade,shipping,industry"
+  },
+  {
+    "id": "paper-023",
+    "title": "Community Energy Cooperatives in Europe",
+    "authors": ["Freya Andersen"],
+    "year": 2021,
+    "venue": "Cooperative Economics Journal",
+    "topics": ["community energy", "renewable energy policy"],
+    "abstract": "Examines the growth and governance of citizen energy cooperatives.",
+    "keyFindings": [
+      "Cooperatives increased local acceptance of renewables.",
+      "Access to finance limited scaling.",
+      "Supportive legal frameworks were decisive."
+    ],
+    "citation": "Andersen, F. (2021). Community energy cooperatives in Europe. Cooperative Economics Journal, 9(1), 40-58.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?community,solar,cooperative"
+  },
+  {
+    "id": "paper-024",
+    "title": "Life-Cycle Emissions of Photovoltaic Manufacturing",
+    "authors": ["Wei Liu", "Anna Novak"],
+    "year": 2020,
+    "venue": "Industrial Ecology Journal",
+    "topics": ["solar", "life cycle", "emissions"],
+    "abstract": "Quantifies embodied emissions in PV module production across manufacturing regions.",
+    "keyFindings": [
+      "Manufacturing grid mix dominated life-cycle emissions.",
+      "Energy payback time fell below two years.",
+      "Recycling reduced end-of-life impacts."
+    ],
+    "citation": "Liu, W., & Novak, A. (2020). Life-cycle emissions of photovoltaic manufacturing. Industrial Ecology Journal, 11(2), 88-106.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?solar,factory,manufacturing"
+  },
+  {
+    "id": "paper-025",
+    "title": "Heat Pumps and Building Decarbonization Policy",
+    "authors": ["Clara Fontaine"],
+    "year": 2023,
+    "venue": "Building Energy Journal",
+    "topics": ["heat pumps", "buildings", "policy"],
+    "abstract": "Reviews policy incentives driving residential heat pump adoption.",
+    "keyFindings": [
+      "Upfront rebates were the strongest adoption lever.",
+      "Cold-climate performance concerns persisted.",
+      "Installer capacity constrained rollout speed."
+    ],
+    "citation": "Fontaine, C. (2023). Heat pumps and building decarbonization policy. Building Energy Journal, 7(1), 25-44.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?heat,pump,home"
+  },
+  {
+    "id": "paper-026",
+    "title": "Renewable Energy and Electricity Market Design",
+    "authors": ["Victor Adeyemi"],
+    "year": 2022,
+    "venue": "Market Design Review",
+    "topics": ["renewable energy policy", "markets", "grid"],
+    "abstract": "Analyzes how wholesale market rules affect renewable revenue and investment.",
+    "keyFindings": [
+      "Energy-only markets produced revenue volatility for renewables.",
+      "Capacity mechanisms improved investment signals.",
+      "Locational pricing reduced curtailment."
+    ],
+    "citation": "Adeyemi, V. (2022). Renewable energy and electricity market design. Market Design Review, 5(3), 170-189.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?electricity,market,energy"
+  },
+  {
+    "id": "paper-027",
+    "title": "Floating Solar on Reservoirs: Potential and Policy",
+    "authors": ["Mia Sørensen"],
+    "year": 2023,
+    "venue": "Applied Solar Research",
+    "topics": ["solar", "floating pv", "policy"],
+    "abstract": "Assesses the technical potential and policy barriers for floating photovoltaics.",
+    "keyFindings": [
+      "Water cooling improved panel efficiency.",
+      "Reduced evaporation offered co-benefits.",
+      "Permitting frameworks were underdeveloped."
+    ],
+    "citation": "Sørensen, M. (2023). Floating solar on reservoirs: Potential and policy. Applied Solar Research, 4(2), 60-78.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?floating,solar,water"
+  },
+  {
+    "id": "paper-028",
+    "title": "Energy Efficiency Standards and Rebound Effects",
+    "authors": ["Grace Thompson"],
+    "year": 2021,
+    "venue": "Efficiency Economics Journal",
+    "topics": ["efficiency", "policy", "rebound"],
+    "abstract": "Investigates the magnitude of rebound effects following efficiency mandates.",
+    "keyFindings": [
+      "Direct rebound effects were modest for appliances.",
+      "Economy-wide rebound was difficult to measure.",
+      "Efficiency standards still delivered net savings."
+    ],
+    "citation": "Thompson, G. (2021). Energy efficiency standards and rebound effects. Efficiency Economics Journal, 8(1), 15-33.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?energy,efficiency,building"
+  },
+  {
+    "id": "paper-029",
+    "title": "Transmission Expansion for Renewable Integration",
+    "authors": ["Hassan Ali", "Julia Roth"],
+    "year": 2022,
+    "venue": "Power Infrastructure Review",
+    "topics": ["renewable energy policy", "transmission", "grid"],
+    "abstract": "Models the transmission buildout required to meet renewable targets.",
+    "keyFindings": [
+      "Inter-regional lines unlocked the most renewable potential.",
+      "Permitting delays were the dominant obstacle.",
+      "Cost allocation disputes stalled projects."
+    ],
+    "citation": "Ali, H., & Roth, J. (2022). Transmission expansion for renewable integration. Power Infrastructure Review, 10(2), 120-141.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?transmission,tower,power"
+  },
+  {
+    "id": "paper-030",
+    "title": "Behavioral Interventions for Household Energy Saving",
+    "authors": ["Emma Larsson"],
+    "year": 2020,
+    "venue": "Behavioral Energy Journal",
+    "topics": ["behavior", "efficiency", "policy"],
+    "abstract": "Tests behavioral nudges such as social comparison on household energy use.",
+    "keyFindings": [
+      "Social comparison reports cut usage by 2-3%.",
+      "Effects decayed without reinforcement.",
+      "Combining nudges with pricing amplified savings."
+    ],
+    "citation": "Larsson, E. (2020). Behavioral interventions for household energy saving. Behavioral Energy Journal, 6(1), 44-62.",
+    "imageUrl": "https://source.unsplash.com/featured/800x450/?home,energy,meter"
+  }
+]

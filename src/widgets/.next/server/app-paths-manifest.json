@@ -1,0 +1,6 @@
+{
+  "/page": "app/page.js",
+  "/summary-view/page": "app/summary-view/page.js",
+  "/paper-grid/page": "app/paper-grid/page.js",
+  "/api/search/route": "app/api/search/route.js"
+}

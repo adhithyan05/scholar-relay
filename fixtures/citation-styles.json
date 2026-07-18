@@ -1,0 +1,46 @@
+{
+  "styles": [
+    {
+      "id": "apa",
+      "name": "APA (7th edition)",
+      "description": "American Psychological Association style, common in the social sciences.",
+      "inTextFormat": "(Author, Year)",
+      "referenceFormat": "Author, A. A. (Year). Title of work. Journal Name, Volume(Issue), pages.",
+      "example": "Alvarez, M., & Wu, D. (2023). Solar subsidies and national emissions: A cross-country analysis. Journal of Energy Policy, 58(3), 210-229.",
+      "rules": [
+        "List authors last name first, initials after.",
+        "Year goes in parentheses immediately after the authors.",
+        "Italicize the journal name and volume number.",
+        "Use an ampersand (&) before the final author."
+      ]
+    },
+    {
+      "id": "ieee",
+      "name": "IEEE",
+      "description": "Institute of Electrical and Electronics Engineers style, common in engineering.",
+      "inTextFormat": "[n]",
+      "referenceFormat": "[n] A. A. Author, \"Title of paper,\" Journal Name, vol. x, no. y, pp. zz-zz, Year.",
+      "example": "[1] M. Alvarez and D. Wu, \"Solar subsidies and national emissions: A cross-country analysis,\" J. Energy Policy, vol. 58, no. 3, pp. 210-229, 2023.",
+      "rules": [
+        "Cite references by bracketed numbers in order of appearance.",
+        "Initials precede the author last name.",
+        "Enclose the paper title in quotation marks.",
+        "Abbreviate journal names where standard."
+      ]
+    },
+    {
+      "id": "mla",
+      "name": "MLA (9th edition)",
+      "description": "Modern Language Association style, common in the humanities.",
+      "inTextFormat": "(Author page)",
+      "referenceFormat": "Author. \"Title of Work.\" Journal Name, vol. x, no. y, Year, pp. zz-zz.",
+      "example": "Alvarez, Marina, and Devon Wu. \"Solar Subsidies and National Emissions: A Cross-Country Analysis.\" Journal of Energy Policy, vol. 58, no. 3, 2023, pp. 210-229.",
+      "rules": [
+        "Spell out author first names.",
+        "Enclose the title in quotation marks and use title case.",
+        "Use 'and' before the final author.",
+        "In-text citations reference author and page number."
+      ]
+    }
+  ]
+}
