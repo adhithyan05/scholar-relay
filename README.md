@@ -66,21 +66,6 @@ An AI-powered research assistant built using **NitroStack MCP** and **LangGraph*
 
 ---
 
-## 📂 Project Structure
-
-```
-scholar-relay/
-│
-├── frontend/
-├── mcp-server/
-├── langgraph/
-├── shared/
-├── database/
-└── README.md
-```
-
----
-
 ## ⚙️ Installation
 
 Clone the repository
@@ -133,9 +118,9 @@ npm run dev
 ## 👥 Team
 
 - Adhithyan S
-- Adithyan
+- Goutham krishna VG
 - Devadath Krishna
-- *(Add any additional team members if applicable)*
+- Abhinav P Madhu
 
 ---
 
